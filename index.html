@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หัวใจไทย - สินค้าจากใจ สู่ใจคนไทยด้วยกัน</title>
+    <meta name="description" content="เว็บไซต์สนับสนุนและนำเสนอสินค้าที่ผลิตโดยกลุ่มผู้เปราะบางในประเทศไทย">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.jpg" alt="โลโก้หัวใจไทย" class="site-logo" />
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">หน้าแรก</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">เกี่ยวกับเรา</a>
+                </li>
+                <li class="nav-item">
+                    <a href="members.html" class="nav-link">กลุ่มสมาชิก</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#shop" class="nav-link">ร้านค้า</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#articles" class="nav-link">บทความ</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#involved" class="nav-link">ร่วมสนับสนุน</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">ติดต่อเรา</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <a href="#login" class="btn btn-login nav-login">Log In</a>
+            <div class="cart-container">
+                <button id="cartBtn" class="cart-btn" aria-label="ตะกร้าสินค้า">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cartCount" class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-video">
+            <video autoplay muted loop>
+                <source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Hope Nest – รังแห่งความหวัง</h1>
+            <p class="hero-subtitle">ร่วมสร้างสังคมที่ยั่งยืน รักโลก รักสังคม ไปด้วยกัน</p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">เลือกชมสินค้า</a>
+                <a href="#involved" class="btn btn-secondary">ร่วมกิจกรรมรักษ์โลก</a>
+                <a href="#people" class="btn btn-tertiary">สมัครอาสา</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>เกี่ยวกับ Hope Nest</h2>
+                <p>Hope Nest คือพื้นที่แห่งความหวังที่รวมพลังของผู้คนที่รักโลกและรักสังคม เราสนับสนุนกลุ่มเปราะบางให้มีโอกาสสร้างรายได้และเติบโตอย่างยั่งยืน ผ่านสินค้ารักษ์โลกและกิจกรรมเพื่อสังคม</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>ภารกิจของเรา</h3>
+                    <p>สร้างโอกาสให้กลุ่มเปราะบางในสังคมไทย ด้วยการสนับสนุนสินค้ารักษ์โลกและกิจกรรมเพื่อสิ่งแวดล้อมและสังคม</p>
+                    <div class="mission-vision">
+                        <div class="mission">
+                            <h4><i class="fas fa-bullseye"></i> ภารกิจ</h4>
+                            <p>สร้างสังคมแห่งความหวังและความร่วมมือ เพื่อโลกที่ยั่งยืน</p>
+                        </div>
+                        <div class="vision">
+                            <h4><i class="fas fa-eye"></i> วิสัยทัศน์</h4>
+                            <p>เป็นศูนย์กลางแห่งการแบ่งปันและการเติบโตของทุกชีวิต</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- People Behind Products Section -->
+    <section id="people" class="people">
+        <div class="container">
+            <div class="section-header">
+                <h2>ผู้สร้างความหวัง</h2>
+                <p>พบกับกลุ่มผู้ผลิตที่ร่วมสร้างสรรค์สินค้ารักษ์โลกและสร้างแรงบันดาลใจให้กับสังคม</p>
+            </div>
+            <div class="people-grid">
+                <div class="person-card">
+                    <div class="person-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="person-info">
+                        <h3>คุณธนัช ชาภักจานนท์</h3>
+                        <p class="person-category">ผู้พิการผู้สร้างงานฝีมือจากวัสดุธรรมชาติ</p>
+                        <p class="person-story">แม้จะมีข้อจำกัดทางร่างกาย แต่คุณสมชายไม่เคยหยุดสร้างสรรค์งานจักสานจากไม้ไผ่เพื่อโลกที่ดีกว่า</p>
+                        <div class="person-products">
+                            <span class="product-tag">งานฝีมือ</span>
+                            <span class="product-tag">รักษ์โลก</span>
+                        </div>
+                        <button class="btn btn-small">ส่งกำลังใจ</button>
+                    </div>
+                </div>
+                <div class="person-card">
+                    <div class="person-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="person-info">
+                        <h3>คุณภษิมา ชาภักจานนท์</h3>
+                        <p class="person-category">ผู้สูงอายุผู้ถ่ายทอดภูมิปัญญา</p>
+                        <p class="person-story">คุณยายสมศรีถ่ายทอดสูตรขนมไทยโบราณและใช้วัตถุดิบปลอดภัยจากธรรมชาติ</p>
+                        <div class="person-products">
+                            <span class="product-tag">ขนมไทย</span>
+                            <span class="product-tag">ปลอดภัย</span>
+                        </div>
+                        <button class="btn btn-small">ส่งกำลังใจ</button>
+                    </div>
+                </div>
+                <div class="person-card">
+                    <div class="person-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="person-info">
+                        <h3>คุณพี่ตุ๊ก</h3>
+                        <p class="person-category">กลุ่มชายขอบผู้สร้างสรรค์งานรีไซเคิล</p>
+                        <p class="person-story">น้องน้ำเปลี่ยนวัสดุเหลือใช้ให้กลายเป็นเครื่องประดับรักษ์โลกที่สวยงามและมีความหมาย</p>
+                        <div class="person-products">
+                            <span class="product-tag">เครื่องประดับ</span>
+                            <span class="product-tag">รีไซเคิล</span>
+                        </div>
+                        <button class="btn btn-small">ส่งกำลังใจ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2>สินค้าเพื่อโลกและสังคม</h2>
+                <p>เลือกซื้อสินค้ารักษ์โลกที่ผลิตโดยกลุ่มผู้เปราะบางและชุมชน</p>
+            </div>
+            <div class="shop-categories">
+                <button class="category-btn active" data-category="all">ทั้งหมด</button>
+                <button class="category-btn" data-category="handicraft">งานฝีมือ</button>
+                <button class="category-btn" data-category="food">อาหารปลอดภัย</button>
+                <button class="category-btn" data-category="textile">ผ้า/สิ่งทอ</button>
+                <button class="category-btn" data-category="jewelry">เครื่องประดับรีไซเคิล</button>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-category="handicraft">
+                    <div class="product-image">
+                        <i class="fas fa-basket"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>ตะกร้าจักสานไม้ไผ่</h3>
+                        <p class="product-description">ตะกร้าจักสานจากไม้ไผ่ธรรมชาติ ผลิตโดยคุณสมชาย</p>
+                        <p class="product-price">฿450</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary">สั่งซื้อ</button>
+                            <button class="btn btn-secondary">เพิ่มในตะกร้า</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="food">
+                    <div class="product-image">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>ขนมทองหยิบปลอดภัย</h3>
+                        <p class="product-description">ขนมทองหยิบสูตรโบราณ วัตถุดิบปลอดภัย ผลิตโดยคุณยายสมศรี</p>
+                        <p class="product-price">฿120</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary">สั่งซื้อ</button>
+                            <button class="btn btn-secondary">เพิ่มในตะกร้า</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="jewelry">
+                    <div class="product-image">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>สร้อยคอรีไซเคิล</h3>
+                        <p class="product-description">สร้อยคอทำจากวัสดุรีไซเคิล ผลิตโดยน้องน้ำ</p>
+                        <p class="product-price">฿280</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary">สั่งซื้อ</button>
+                            <button class="btn btn-secondary">เพิ่มในตะกร้า</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Ranking Board Section -->
+    <section id="user-ranking" class="user-ranking">
+        <div class="container">
+            <div class="section-header">
+                <h2>กระดานจัดอันดับผู้ใช้</h2>
+                <p>ขอบคุณผู้ใช้ที่สนับสนุนและสั่งซื้อสินค้ากับเรา!</p>
+            </div>
+            <div class="ranking-board">
+                <table id="rankingTable">
+                    <thead>
+                        <tr>
+                            <th>อันดับ</th>
+                            <th>ชื่อผู้ใช้</th>
+                            <th>อีเมล</th>
+                            <th>จำนวนคำสั่งซื้อ</th>
+                            <th>ยอดรวม (บาท)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Ranking rows will be filled by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="articles">
+        <div class="container">
+            <div class="section-header">
+                <h2>เรื่องราวและแรงบันดาลใจ</h2>
+                <p>แบ่งปันความหวังและความรู้เพื่อโลกและสังคมที่ดีขึ้น</p>
+            </div>
+            <div class="articles-grid">
+                <article class="article-card">
+                    <div class="article-image">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <div class="article-content">
+                        <h3>ชีวิตใหม่ของผู้พิการกับงานฝีมือรักษ์โลก</h3>
+                        <p class="article-excerpt">เรื่องราวการเปลี่ยนแปลงชีวิตของผู้พิการที่สร้างรายได้จากงานฝีมือธรรมชาติ...</p>
+                        <div class="article-meta">
+                            <span class="article-date">15 มิถุนายน 2024</span>
+                            <span class="article-category">แรงบันดาลใจ</span>
+                        </div>
+                        <a href="#" class="btn btn-small">อ่านเพิ่มเติม</a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <div class="article-content">
+                        <h3>สิ่งแวดล้อมกับชีวิตผู้สูงอายุ</h3>
+                        <p class="article-excerpt">การใช้ชีวิตอย่างยั่งยืนและการถ่ายทอดภูมิปัญญาเพื่อสิ่งแวดล้อม...</p>
+                        <div class="article-meta">
+                            <span class="article-date">10 มิถุนายน 2024</span>
+                            <span class="article-category">ความรู้</span>
+                        </div>
+                        <a href="#" class="btn btn-small">อ่านเพิ่มเติม</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Involved Section -->
+    <section id="involved" class="involved">
+        <div class="container">
+            <div class="section-header">
+                <h2>ร่วมสร้างความหวัง</h2>
+                <p>มีหลายวิธีที่คุณสามารถร่วมสร้างสังคมและสิ่งแวดล้อมที่ดีขึ้นกับเรา</p>
+            </div>
+            <div class="involved-grid">
+                <div class="involved-card">
+                    <div class="involved-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>สมัครอาสา</h3>
+                    <p>ร่วมเป็นอาสาสมัครในกิจกรรมเพื่อโลกและสังคม</p>
+                    <button class="btn btn-primary">สมัคร</button>
+                </div>
+                <div class="involved-card">
+                    <div class="involved-icon">
+                        <i class="fas fa-donate"></i>
+                    </div>
+                    <h3>ร่วมบริจาค</h3>
+                    <p>บริจาคเงินหรือสิ่งของเพื่อสนับสนุนโครงการ Hope Nest</p>
+                    <button class="btn btn-primary">บริจาค</button>
+                </div>
+                <div class="involved-card">
+                    <div class="involved-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>แบ่งปันความรู้</h3>
+                    <p>ร่วมแบ่งปันความรู้หรือทักษะเพื่อสร้างสังคมแห่งความหวัง</p>
+                    <button class="btn btn-primary">แบ่งปัน</button>
+                </div>
+                <div class="involved-card">
+                    <div class="involved-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>เป็นพันธมิตร</h3>
+                    <p>ร่วมเป็นพันธมิตรธุรกิจหรือองค์กรเพื่อขยายผลกระทบเชิงบวก</p>
+                    <button class="btn btn-primary">ติดต่อเรา</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Events Section -->
+    <section id="news" class="news">
+        <div class="container">
+            <div class="section-header">
+                <h2>ข่าวสารและกิจกรรม</h2>
+                <p>ติดตามกิจกรรมรักษ์โลกและข่าวสารล่าสุดจาก Hope Nest</p>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-image">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="news-content">
+                        <h3>กิจกรรมปลูกป่า Hope Nest</h3>
+                        <p class="news-excerpt">ร่วมปลูกต้นไม้และฟื้นฟูธรรมชาติกับเราในกิจกรรมประจำปี...</p>
+                        <div class="news-meta">
+                            <span class="news-date">20 มิถุนายน 2024</span>
+                            <span class="news-type">กิจกรรม</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="news-content">
+                        <h3>เวิร์กช็อปรีไซเคิลสร้างสรรค์</h3>
+                        <p class="news-excerpt">เรียนรู้การรีไซเคิลและสร้างสรรค์ผลิตภัณฑ์ใหม่จากวัสดุเหลือใช้...</p>
+                        <div class="news-meta">
+                            <span class="news-date">25 มิถุนายน 2024</span>
+                            <span class="news-type">เวิร์กช็อป</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>ติดต่อ Hope Nest</h2>
+                <p>เรายินดีรับฟังทุกข้อเสนอแนะและพร้อมร่วมสร้างสังคมที่ยั่งยืนกับคุณ</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>ข้อมูลติดต่อ</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>ที่อยู่</h4>
+                            <p>123 ถนนความหวัง แขวงรักษ์โลก เขตยั่งยืน กรุงเทพฯ 10000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>โทรศัพท์</h4>
+                            <p>02-123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>อีเมล</h4>
+                            <p>hello@hopenest.org</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-line"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="ชื่อ-นามสกุล" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="อีเมล" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="หัวข้อ" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="ข้อความ" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">ส่งข้อความ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners">
+        <div class="container">
+            <div class="section-header">
+                <h2>พันธมิตรและผู้สนับสนุน</h2>
+                <p>ขอบคุณพันธมิตรที่ร่วมสนับสนุนโครงการของเรา</p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-logo">
+                    <i class="fas fa-building"></i>
+                    <span>องค์กร A</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fas fa-building"></i>
+                    <span>องค์กร B</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fas fa-building"></i>
+                    <span>องค์กร C</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fas fa-building"></i>
+                    <span>องค์กร D</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="logo.jpg" alt="โลโก้หัวใจไทย" class="site-logo" />
+                    <p>สินค้าจากใจ สู่ใจคนไทยด้วยกัน สร้างโอกาสและยกระดับคุณภาพชีวิตของกลุ่มผู้เปราะบางในสังคมไทย</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-line"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>เมนูหลัก</h4>
+                    <ul>
+                        <li><a href="#home">หน้าแรก</a></li>
+                        <li><a href="#about">เกี่ยวกับเรา</a></li>
+                        <li><a href="#people">ผู้ผลิต</a></li>
+                        <li><a href="#shop">ร้านค้า</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>บริการ</h4>
+                    <ul>
+                        <li><a href="#articles">บทความ</a></li>
+                        <li><a href="#involved">ร่วมสนับสนุน</a></li>
+                        <li><a href="#news">ข่าวสาร</a></li>
+                        <li><a href="#contact">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>รับข่าวสาร</h4>
+                    <p>สมัครรับข่าวสารและกิจกรรมล่าสุดจากเรา</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="อีเมลของคุณ">
+                        <button type="submit" class="btn btn-primary">สมัคร</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 หัวใจไทย. สงวนลิขสิทธิ์.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeLoginModal">&times;</span>
+            <h2>เข้าสู่ระบบ</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">อีเมล</label>
+                    <input type="email" id="loginEmail" name="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">รหัสผ่าน</label>
+                    <input type="password" id="loginPassword" name="loginPassword" required>
+                </div>
+                <button type="submit" class="btn btn-primary">เข้าสู่ระบบ</button>
+            </form>
+            <div style="text-align:center; margin-top:1rem;">
+                <a href="#" id="showRegister" style="color:#1a7f5a; text-decoration:underline; cursor:pointer;">สมัครสมาชิก</a>
+            </div>
+            <form id="registerForm" style="display:none; margin-top:1.5rem;">
+                <div class="form-group">
+                    <label for="registerName">ชื่อ-นามสกุล</label>
+                    <input type="text" id="registerName" name="registerName" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">อีเมล</label>
+                    <input type="email" id="registerEmail" name="registerEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">รหัสผ่าน</label>
+                    <input type="password" id="registerPassword" name="registerPassword" required>
+                </div>
+                <button type="submit" class="btn btn-primary">สมัครสมาชิก</button>
+                <div style="text-align:center; margin-top:1rem;">
+                    <a href="#" id="showLogin" style="color:#1a7f5a; text-decoration:underline; cursor:pointer;">เข้าสู่ระบบ</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <span class="close" id="closeCartModal">&times;</span>
+            <h2>ตะกร้าสินค้า</h2>
+            <div id="cartItems"></div>
+            <div id="cartTotal" class="cart-total"></div>
+            <button id="checkoutBtn" class="btn btn-primary" style="margin-top:1rem;">สั่งซื้อสินค้า</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkoutModal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <span class="close" id="closeCheckoutModal">&times;</span>
+            <h2>กรอกข้อมูลสำหรับการสั่งซื้อ</h2>
+            <form id="checkoutForm">
+                <div class="form-group">
+                    <label for="checkoutName">ชื่อ-นามสกุล</label>
+                    <input type="text" id="checkoutName" name="checkoutName" required>
+                </div>
+                <div class="form-group">
+                    <label for="checkoutAddress">ที่อยู่</label>
+                    <textarea id="checkoutAddress" name="checkoutAddress" rows="2" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="checkoutPhone">เบอร์โทรศัพท์</label>
+                    <input type="tel" id="checkoutPhone" name="checkoutPhone" required pattern="[0-9]{9,15}">
+                </div>
+                <div class="form-group">
+                    <label for="checkoutEmail">อีเมล</label>
+                    <input type="email" id="checkoutEmail" name="checkoutEmail" required>
+                </div>
+                <button type="submit" class="btn btn-primary">ยืนยันการสั่งซื้อ</button>
+            </form>
+            <div id="checkoutSummary" style="display:none;"></div>
+        </div>
+    </div>
+</body>
+</html> 
